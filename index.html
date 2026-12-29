@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080305">
+  <title>Countdown zum Neujahr</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="particle-rays.js" defer></script>
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Bitcount+Single:wght@100..900&family=Fleur+De+Leah&family=Foldit:wght@100..900&family=Monoton&family=Rubik+80s+Fade&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="scene">
+    <canvas id="particle-rays" class="particle-rays" aria-hidden="true"></canvas>
+    <section class="countdown-container">
+      <h1>Countdown zum Neujahr</h1>
+      <div id="countdown" aria-live="on">
+        <div class="time-unit"><span class="number" id="days">00</span><span class="unit">Tage</span></div>
+        <div class="time-unit"><span class="number" id="hours">00</span><span class="unit">Stunden</span></div>
+        <div class="time-unit"><span class="number" id="minutes">00</span><span class="unit">Minuten</span></div>
+        <div class="time-unit"><span class="number" id="seconds">00</span><span class="unit">Sekunden</span></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
