@@ -25,8 +25,6 @@ function updateCountdown() {
     document.getElementById("minutes").textContent = minutes;
     document.getElementById("seconds").textContent = seconds;
     if (days === 0 && hours === 0 && minutes === 0 && seconds === 0) {
-        document.getElementById("countdown").style.display = "none";
-        document.getElementById("new-year-message").style.display = "block";
          window.location.replace("/ny.html");
     }
 }
